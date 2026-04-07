@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{custom}
+
+% Page layout
+\usepackage[margin=0.75in]{geometry}
+
+% Encoding and fonts
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+% Font and spacing
+\usepackage{parskip}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+
+% Hyperlink styling
+\hypersetup{
+  colorlinks=true,
+  urlcolor=black,
+  linkcolor=black
+}
+
+% Section style — full-width rule under heading
+\titleformat{\section}
+  {\large\bfseries}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing{\section}
+  {0pt}
+  {10pt}
+  {5pt}
+
+% Subsection style for job titles / project names
+\titleformat{\subsection}[runin]
+  {\normalsize\bfseries}
+  {}
+  {0em}
+  {}
+
+\titlespacing{\subsection}
+  {0pt}
+  {6pt}
+  {2pt}
+
+% Remove page numbers
+\pagestyle{empty}
+
+% Paragraph indent
+\setlength{\parindent}{0pt}
+
+% Tight list style for bullet points
+\setlist[itemize]{
+  leftmargin=1.2em,
+  itemsep=1pt,
+  parsep=0pt,
+  topsep=3pt
+}
